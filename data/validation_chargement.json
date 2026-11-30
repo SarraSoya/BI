@@ -1,0 +1,29 @@
+{
+  "reponses": 46181,
+  "utilisateurs": 35703,
+  "scores_notes_valides": 30197,
+  "par_annee": [
+    {
+      "annee": "2023-2024",
+      "reponses": 23218,
+      "utilisateurs": 16010,
+      "scores_valides": 13380
+    },
+    {
+      "annee": "2024-2025",
+      "reponses": 22963,
+      "utilisateurs": 19693,
+      "scores_valides": 16817
+    }
+  ],
+  "dernier_chargement": {
+    "staging": 46181,
+    "insertions": 0,
+    "corrections_historisees": 0,
+    "total_entrepot": 46181,
+    "qualite": "OK"
+  },
+  "serveur": "SARRA",
+  "base": "IA_Performance_DW_Finale",
+  "duree_secondes": 8.7
+}

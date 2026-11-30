@@ -1,0 +1,130 @@
+{
+  "modele": "Pensée critique — SVM linéaire calibré",
+  "cible": "CriticalThinkingScore",
+  "algorithme": "LinearSVC + CalibratedClassifierCV",
+  "n_total": 29153,
+  "n_train": 23322,
+  "n_test": 5831,
+  "distribution_classes": {
+    "0": 8158,
+    "1": 9995,
+    "2": 11000
+  },
+  "ameliorations_qualite_donnees": {
+    "indicateurs_valeurs_manquantes": false,
+    "regroupement_categories_rares": false,
+    "standardisation_robuste": false,
+    "poids_classes_automatiques": null
+  },
+  "validation_croisee": {
+    "nombre_plis": 5,
+    "f1_macro_moyen": 0.4399726907427282,
+    "f1_macro_ecart_type": 0.00745758845530802
+  },
+  "meilleurs_parametres": {
+    "modele__C": 0.1
+  },
+  "test": {
+    "accuracy": 0.44966558051792144,
+    "precision_macro": 0.4420557358596256,
+    "recall_macro": 0.4423472821526628,
+    "f1_macro": 0.4378400164185547,
+    "f1_par_classe": {
+      "0": 0.4174726989079563,
+      "1": 0.364822695035461,
+      "2": 0.5312246553122466
+    },
+    "recall_par_classe": {
+      "0": 0.4099264705882353,
+      "1": 0.3216608304152076,
+      "2": 0.5954545454545455
+    }
+  },
+  "baseline_test": {
+    "accuracy": 0.37729377465271824,
+    "precision_macro": 0.12576459155090608,
+    "recall_macro": 0.3333333333333333,
+    "f1_macro": 0.18262565890507618,
+    "f1_par_classe": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.5478769767152285
+    },
+    "recall_par_classe": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 1.0
+    }
+  },
+  "classification_report": {
+    "Faible": {
+      "precision": 0.4253019707565162,
+      "recall": 0.4099264705882353,
+      "f1-score": 0.4174726989079563,
+      "support": 1632.0
+    },
+    "Moyenne": {
+      "precision": 0.4213630406290957,
+      "recall": 0.3216608304152076,
+      "f1-score": 0.364822695035461,
+      "support": 1999.0
+    },
+    "Élevée": {
+      "precision": 0.479502196193265,
+      "recall": 0.5954545454545455,
+      "f1-score": 0.5312246553122466,
+      "support": 2200.0
+    },
+    "accuracy": 0.44966558051792144,
+    "macro avg": {
+      "precision": 0.4420557358596256,
+      "recall": 0.4423472821526628,
+      "f1-score": 0.4378400164185547,
+      "support": 5831.0
+    },
+    "weighted avg": {
+      "precision": 0.44440102317224833,
+      "recall": 0.44966558051792144,
+      "f1-score": 0.4423409798800573,
+      "support": 5831.0
+    }
+  },
+  "importance_variables": [
+    {
+      "variable": "StudyCountry",
+      "importance_moyenne": 0.06846458188511342,
+      "ecart_type": 0.0051467020150001595
+    },
+    {
+      "variable": "UsageFrequency",
+      "importance_moyenne": 0.04030018595460796,
+      "ecart_type": 0.004572722981964277
+    },
+    {
+      "variable": "StudyLevelCode",
+      "importance_moyenne": 0.002831563255999414,
+      "ecart_type": 0.0008363679779978798
+    },
+    {
+      "variable": "Age",
+      "importance_moyenne": 0.0015754509006493333,
+      "ecart_type": 0.0011325103064381296
+    },
+    {
+      "variable": "StudyFieldCode",
+      "importance_moyenne": 0.0007815514897227982,
+      "ecart_type": 0.001061384556897318
+    },
+    {
+      "variable": "LearningModeCode",
+      "importance_moyenne": 4.5343650470475175e-05,
+      "ecart_type": 0.00020351105737223885
+    },
+    {
+      "variable": "AcademicYear",
+      "importance_moyenne": -0.000575235511240979,
+      "ecart_type": 0.002026351295623876
+    }
+  ],
+  "note_importance": "Importance prédictive par permutation, sans interprétation causale."
+}

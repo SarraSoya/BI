@@ -1,0 +1,130 @@
+{
+  "modele": "Compétences IA — Régression logistique",
+  "cible": "AILiteracyScore",
+  "algorithme": "LogisticRegression",
+  "n_total": 29167,
+  "n_train": 23333,
+  "n_test": 5834,
+  "distribution_classes": {
+    "0": 3408,
+    "1": 10042,
+    "2": 15717
+  },
+  "ameliorations_qualite_donnees": {
+    "indicateurs_valeurs_manquantes": false,
+    "regroupement_categories_rares": false,
+    "standardisation_robuste": false,
+    "poids_classes_automatiques": null
+  },
+  "validation_croisee": {
+    "nombre_plis": 5,
+    "f1_macro_moyen": 0.39271603487847545,
+    "f1_macro_ecart_type": 0.004962759845065482
+  },
+  "meilleurs_parametres": {
+    "modele__C": 0.2
+  },
+  "test": {
+    "accuracy": 0.43829276654096677,
+    "precision_macro": 0.41404472134598896,
+    "recall_macro": 0.439325059929321,
+    "f1_macro": 0.39663928268262677,
+    "f1_par_classe": {
+      "0": 0.2691251471165163,
+      "1": 0.35119726339794755,
+      "2": 0.5695954375334165
+    },
+    "recall_par_classe": {
+      "0": 0.5029325513196481,
+      "1": 0.30677290836653387,
+      "2": 0.5082697201017812
+    }
+  },
+  "baseline_test": {
+    "accuracy": 0.5389098388755571,
+    "precision_macro": 0.17963661295851904,
+    "recall_macro": 0.3333333333333333,
+    "f1_macro": 0.23345956783247937,
+    "f1_par_classe": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.7003787034974381
+    },
+    "recall_par_classe": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 1.0
+    }
+  },
+  "classification_report": {
+    "Faible": {
+      "precision": 0.18371719335832887,
+      "recall": 0.5029325513196481,
+      "f1-score": 0.2691251471165163,
+      "support": 682.0
+    },
+    "Moyenne": {
+      "precision": 0.4106666666666667,
+      "recall": 0.30677290836653387,
+      "f1-score": 0.35119726339794755,
+      "support": 2008.0
+    },
+    "Élevée": {
+      "precision": 0.6477503040129712,
+      "recall": 0.5082697201017812,
+      "f1-score": 0.5695954375334165,
+      "support": 3144.0
+    },
+    "accuracy": 0.43829276654096677,
+    "macro avg": {
+      "precision": 0.41404472134598896,
+      "recall": 0.439325059929321,
+      "f1-score": 0.39663928268262677,
+      "support": 5834.0
+    },
+    "weighted avg": {
+      "precision": 0.511902767972888,
+      "recall": 0.43829276654096677,
+      "f1-score": 0.45929988187206106,
+      "support": 5834.0
+    }
+  },
+  "importance_variables": [
+    {
+      "variable": "UsageFrequency",
+      "importance_moyenne": 0.04446433523671428,
+      "ecart_type": 0.004199963499134221
+    },
+    {
+      "variable": "StudyCountry",
+      "importance_moyenne": 0.026830236865071966,
+      "ecart_type": 0.004785746668565067
+    },
+    {
+      "variable": "AcademicYear",
+      "importance_moyenne": 0.0033083208247540186,
+      "ecart_type": 0.0013451354201953667
+    },
+    {
+      "variable": "Age",
+      "importance_moyenne": 0.0020083145620598208,
+      "ecart_type": 0.0015779522074848343
+    },
+    {
+      "variable": "StudyFieldCode",
+      "importance_moyenne": 0.0018579453028464642,
+      "ecart_type": 0.00023275490151162617
+    },
+    {
+      "variable": "LearningModeCode",
+      "importance_moyenne": 0.0013168963929197752,
+      "ecart_type": 0.004279907981382435
+    },
+    {
+      "variable": "StudyLevelCode",
+      "importance_moyenne": 0.0007609370932427529,
+      "ecart_type": 0.001079976291599209
+    }
+  ],
+  "note_importance": "Importance prédictive par permutation, sans interprétation causale."
+}

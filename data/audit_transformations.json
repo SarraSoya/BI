@@ -1,0 +1,50 @@
+{
+  "2023-2024": {
+    "stats": {
+      "reponses": 23218,
+      "utilisateurs": 16010,
+      "utilisateurs_sans_cible": 2630,
+      "adoption_inconnue": 804,
+      "valides_Q27b": 13380,
+      "valides_Q26f": 13387,
+      "valides_Q29i": 12894,
+      "valides_Q29e": 12891,
+      "non_utilisateurs": 6404,
+      "colonnes_sources": 174
+    },
+    "valeurs_manquantes": {
+      "Q27b": 9838,
+      "Q26f": 9831,
+      "Q29i": 10324,
+      "Q29e": 10327,
+      "Q4": 301,
+      "Q3": 299
+    },
+    "anomalies": {},
+    "fichier": "enquete_2023_2024.xlsx"
+  },
+  "2024-2025": {
+    "stats": {
+      "reponses": 22963,
+      "adoption_inconnue": 1351,
+      "non_utilisateurs": 1919,
+      "utilisateurs": 19693,
+      "utilisateurs_sans_cible": 2876,
+      "valides_Q27b": 16817,
+      "valides_Q26f": 16822,
+      "valides_Q29i": 16273,
+      "valides_Q29e": 16262,
+      "colonnes_sources": 180
+    },
+    "valeurs_manquantes": {
+      "Q27b": 6146,
+      "Q26f": 6141,
+      "Q29i": 6690,
+      "Q29e": 6701,
+      "Q3": 300,
+      "Q4": 412
+    },
+    "anomalies": {},
+    "fichier": "enquete_2024_2025.xlsx"
+  }
+}

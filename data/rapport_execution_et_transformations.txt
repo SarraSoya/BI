@@ -1,0 +1,59 @@
+﻿RAPPORT ETL PYTHON - IA GENERATIVE & PERFORMANCE ACADEMIQUE
+==============================================================
+Date : 2026-10-26T21:24:48
+Sources : enquete_2023_2024.xlsx / enquete_2024_2025.xlsx
+
+TRANSFORMATIONS
+1. Lecture des 174 colonnes (2023-24) et 180 colonnes (2024-25).
+2. Harmonisation de Q13 (1=oui,2=non) et Q13a (1=oui,0=non).
+3. Normalisation des textes et valeurs invalides / manquantes -> NULL.
+4. Recodage annee, pays etudes Q4, niveau Q8, domaine Q10 et mode Q11.
+5. Age Q3 uniquement de 18 a 100, sinon NULL.
+6. Usage general Q15 : echelle 1-5, seulement utilisateurs ChatGPT.
+7. Performance Q27b (amelioration des notes DECLAREE) : score 1-5.
+8. Classes : Faible=1-2 ; Moyenne=3 ; Elevee=4-5 ; NULL si manquant.
+9. Motivation Q26f, AI literacy Q29i, pensee critique Q29e.
+10. Chargement incremental des faits : insertion des nouvelles reponses,
+    mise a jour des corrections et conservation de l ancienne version
+    dans etl.FactSurveyRevision.
+11. Identifiant technique = annee + numero de ligne Excel; pas de
+    suppression de faux doublons sans identifiant etudiant officiel.
+12. Schema en etoile simplifie : dimensions annee/pays/niveau/domaine/mode
+    et table FactStudentSurvey. BridgeStudentUsage a ete supprimee.
+LIMITES : Q27b est une perception et pas une note administrative.
+          Aucun suivi individuel entre vagues sans identifiant etudiant stable.
+
+STATISTIQUES
+2023-2024: {'reponses': 23218, 'utilisateurs': 16010, 'utilisateurs_sans_cible': 2630, 'adoption_inconnue': 804, 'valides_Q27b': 13380, 'valides_Q26f': 13387, 'valides_Q29i': 12894, 'valides_Q29e': 12891, 'non_utilisateurs': 6404, 'colonnes_sources': 174}
+2024-2025: {'reponses': 22963, 'adoption_inconnue': 1351, 'non_utilisateurs': 1919, 'utilisateurs': 19693, 'utilisateurs_sans_cible': 2876, 'valides_Q27b': 16817, 'valides_Q26f': 16822, 'valides_Q29i': 16273, 'valides_Q29e': 16262, 'colonnes_sources': 180}
+
+VALIDATION SQL SERVER
+{
+  "reponses": 46181,
+  "utilisateurs": 35703,
+  "scores_notes_valides": 30197,
+  "par_annee": [
+    {
+      "annee": "2023-2024",
+      "reponses": 23218,
+      "utilisateurs": 16010,
+      "scores_valides": 13380
+    },
+    {
+      "annee": "2024-2025",
+      "reponses": 22963,
+      "utilisateurs": 19693,
+      "scores_valides": 16817
+    }
+  ],
+  "dernier_chargement": {
+    "staging": 46181,
+    "insertions": 0,
+    "corrections_historisees": 0,
+    "total_entrepot": 46181,
+    "qualite": "OK"
+  },
+  "serveur": "SARRA",
+  "base": "IA_Performance_DW_Finale",
+  "duree_secondes": 8.7
+}
